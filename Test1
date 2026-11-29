@@ -551,25 +551,6 @@ https://raw.githubusercontent.com/zaxacaasada/zaxatv/refs/heads/main/max04.m3u8
 #EXTVLCOPT:http-referrer=https://github.com/
 https://raw.githubusercontent.com/zaxacaasada/zaxatv/refs/heads/main/max05.m3u8
 
-#EXTINF:-1 group-title="ช่องกีฬาทั่วไป" tvg-logo="https://raw.githubusercontent.com/zaxacaasada/logotv/refs/heads/main/MonomaxSportsTV.png",MAX06
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
-#EXTVLCOPT:http-referrer=https://github.com/
-https://raw.githubusercontent.com/zaxacaasada/zaxatv/refs/heads/main/max06.m3u8
-
-#EXTINF:-1 group-title="ช่องกีฬาทั่วไป" tvg-logo="https://raw.githubusercontent.com/zaxacaasada/logotv/refs/heads/main/MonomaxSportsTV.png",MAX07
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
-#EXTVLCOPT:http-referrer=https://github.com/
-https://raw.githubusercontent.com/zaxacaasada/zaxatv/refs/heads/main/max07.m3u8
-
-#EXTINF:-1 group-title="ช่องกีฬาทั่วไป" tvg-logo="https://raw.githubusercontent.com/zaxacaasada/logotv/refs/heads/main/MonomaxSportsTV.png",MAX08
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
-#EXTVLCOPT:http-referrer=https://github.com/
-https://raw.githubusercontent.com/zaxacaasada/zaxatv/refs/heads/main/max08.m3u8
-
-#EXTINF:-1 group-title="ช่องกีฬาทั่วไป" tvg-logo="https://raw.githubusercontent.com/zaxacaasada/logotv/refs/heads/main/MonomaxSportsTV.png",MAX09
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
-#EXTVLCOPT:http-referrer=https://github.com/
-https://raw.githubusercontent.com/zaxacaasada/zaxatv/refs/heads/main/max09.m3u8
 
 
 
